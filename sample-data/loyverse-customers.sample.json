@@ -1,0 +1,10 @@
+[
+  { "id": "c1", "name": "Jordan Lee",        "email": "jordan.lee@example.com" },
+  { "id": "c2", "name": "Casey Kim",         "email": "casey.kim@example.com" },
+  { "id": "c3", "name": "Alex Chen",         "email": "alex.chen@example.com" },
+  { "id": "c4", "name": "Sam Rivera",        "email": "sam.rivera@example.com" },
+  { "id": "c5", "name": "Taylor Brooks",     "email": "taylor.brooks@example.com" },
+  { "id": "c6", "name": "Morgan Diaz",       "email": "morgan.diaz@example.com" },
+  { "id": "c7", "name": "Walk-in customer",  "email": "walkin1@example.com" },
+  { "id": "c8", "name": "Walk-in customer",  "email": "walkin2@example.com" }
+]
