@@ -7,6 +7,10 @@ the form.
 > No real signup or customer data — `sample-data/` is fabricated (fictional names, `@example.com`
 > emails) and only demonstrates the mechanism. The finding described below is real; the data that
 > reproduces it here is not.
+>
+> The original analysis ran as a one-off ad hoc script, not a maintained tool, and that script no
+> longer exists. `reconcile.js` is a clean reimplementation of the same logic, written from the
+> finding itself and published here with fictional data.
 
 ## The finding
 
